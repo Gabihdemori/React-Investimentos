@@ -20,4 +20,4 @@ npm start
 ```
 
 ## Imagem
-![Investimento Screenshot](https://github.com/GuilhermeCanina/Investimento-React/blob/257bff445cbd674ba9d635a1f6fe983e25c89c06/assets/images/Captura%20de%20tela%202025-07-28%20095708.png)
+![Investimento Screenshot](https://github.com/Gabihdemori/React-Investimentos/blob/3a4e19ea8f378a5a8c5730b5dfd7a039bc2814cd/assets/images/Investimentos.png)
